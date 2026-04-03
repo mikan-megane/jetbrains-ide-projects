@@ -4,7 +4,6 @@ import {
   closeMainWindow,
   Icon,
   List,
-  open,
   showToast,
   Toast,
 } from "@raycast/api";
